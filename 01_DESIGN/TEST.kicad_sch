@@ -17,16 +17,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 63.5) (xy 125.73 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "149fd62d-b273-4f4d-be8b-9b93bfa62c9a")
-	)
-	(wire
-		(pts
 			(xy 116.84 73.66) (xy 125.73 73.66)
 		)
 		(stroke
@@ -235,26 +225,6 @@
 		)
 		(uuid "cb2a1e7a-7bf7-4887-9f4a-847eeb6f4492")
 	)
-	(wire
-		(pts
-			(xy 116.84 60.96) (xy 125.73 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f607c8e5-e5a7-4f54-81a2-a16a92e12cc8")
-	)
-	(wire
-		(pts
-			(xy 116.84 58.42) (xy 125.73 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f750ce88-dc67-4e8d-badd-23e7d7ecd5d7")
-	)
 	(sheet
 		(at 184.15 53.34)
 		(size 50.8 52.07)
@@ -451,36 +421,6 @@
 		(pin "ESP_ATM90_CS" output
 			(at 125.73 35.56 180)
 			(uuid "c2e3fd15-f9bb-46d9-b1d5-3c6e37d4b38e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ESP_ATM90_ZX0" input
-			(at 125.73 58.42 180)
-			(uuid "6f4afe78-147b-4b94-b802-1e91b37d9c01")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ESP_ATM90_ZX1" input
-			(at 125.73 60.96 180)
-			(uuid "a0e24c58-d146-439f-a917-73cbae8c9d6e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ESP_ATM90_ZX2" input
-			(at 125.73 63.5 180)
-			(uuid "d26edbbe-2592-45fe-9df3-4d2d0eb8010b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -833,36 +773,6 @@
 		(pin "WARNOUT" output
 			(at 116.84 78.74 0)
 			(uuid "8f9af155-8b9c-4c4e-9f35-74f5d413ee09")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ZX0" output
-			(at 116.84 58.42 0)
-			(uuid "4e66eb1e-3204-4ff3-a7fd-436cfeb3df71")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ZX1" output
-			(at 116.84 60.96 0)
-			(uuid "31ad24f1-1554-4539-8f56-a4b59cc4077f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ZX2" output
-			(at 116.84 63.5 0)
-			(uuid "88dd8d8a-d4a8-407c-bbe9-88ec3dbc7a81")
 			(effects
 				(font
 					(size 1.27 1.27)

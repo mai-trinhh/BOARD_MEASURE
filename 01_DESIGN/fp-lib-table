@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "IPX_SOCKET") (type "KiCad") (uri "${KIPRJMOD}/IPX_SOCKET.pretty") (options "") (descr ""))
+)
