@@ -1794,7 +1794,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Crystal_GND3"
+		(symbol "Device:Crystal_Small"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1805,7 +1808,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Y"
-				(at 0 5.715 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1814,8 +1817,8 @@
 					)
 				)
 			)
-			(property "Value" "Crystal_GND3"
-				(at 0 3.81 0)
+			(property "Value" "Crystal_Small"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1846,7 +1849,7 @@
 					)
 				)
 			)
-			(property "Description" "Three pin crystal, GND on pin 3"
+			(property "Description" "Two pin crystal, small symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1879,37 +1882,13 @@
 					)
 				)
 			)
-			(symbol "Crystal_GND3_0_1"
+			(symbol "Crystal_Small_0_1"
 				(polyline
 					(pts
-						(xy -2.54 0) (xy -1.905 0)
+						(xy -1.27 -0.762) (xy -1.27 0.762)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -1.27) (xy -1.905 1.27)
-					)
-					(stroke
-						(width 0.508)
+						(width 0.381)
 						(type default)
 					)
 					(fill
@@ -1917,20 +1896,8 @@
 					)
 				)
 				(rectangle
-					(start -1.143 2.54)
-					(end 1.143 -2.54)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.81) (xy 0 -3.556)
-					)
+					(start -0.762 -1.524)
+					(end 0.762 1.524)
 					(stroke
 						(width 0)
 						(type default)
@@ -1941,22 +1908,10 @@
 				)
 				(polyline
 					(pts
-						(xy 1.905 1.27) (xy 1.905 -1.27)
+						(xy 1.27 -0.762) (xy 1.27 0.762)
 					)
 					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
+						(width 0.381)
 						(type default)
 					)
 					(fill
@@ -1964,9 +1919,9 @@
 					)
 				)
 			)
-			(symbol "Crystal_GND3_1_1"
+			(symbol "Crystal_Small_1_1"
 				(pin passive line
-					(at -3.81 0 0)
+					(at -2.54 0 0)
 					(length 1.27)
 					(name "1"
 						(effects
@@ -1984,7 +1939,7 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
+					(at 2.54 0 180)
 					(length 1.27)
 					(name "2"
 						(effects
@@ -1994,24 +1949,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3615,12 +3552,6 @@
 		(uuid "06d992e1-7596-4c76-831a-a0f3fcc77ac3")
 	)
 	(junction
-		(at 21.59 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0de01a3d-949b-47ce-8ef6-17e9ed386f13")
-	)
-	(junction
 		(at 139.7 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3681,6 +3612,12 @@
 		(uuid "67540a5a-deab-479d-8a4e-9b9aab4c468f")
 	)
 	(junction
+		(at 40.64 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68dd674c-2a1d-468a-95ff-4fdcf6efd196")
+	)
+	(junction
 		(at 48.26 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3691,6 +3628,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f4dc4b7-758a-4b98-b58e-d0995589c1fa")
+	)
+	(junction
+		(at 40.64 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7067795c-90cf-4d87-8df3-b8a60d208180")
 	)
 	(junction
 		(at 55.88 161.29)
@@ -3717,12 +3660,6 @@
 		(uuid "9226bf66-0020-4a65-884f-4431708b57ec")
 	)
 	(junction
-		(at 40.64 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "962fa50c-2d4d-453a-8dc1-1cfbe0dd8c43")
-	)
-	(junction
 		(at 223.52 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3739,12 +3676,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8dca2e1-2358-42a8-9895-2dc028c097b0")
-	)
-	(junction
-		(at 40.64 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c904ddf7-8c31-478c-b312-b3c29a8ae7fc")
 	)
 	(junction
 		(at 185.42 54.61)
@@ -3820,6 +3751,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 135.89) (xy 54.61 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0752f9a9-60d8-48fc-bc5c-856c5cdf28ba")
+	)
+	(wire
+		(pts
 			(xy 187.96 121.92) (xy 200.66 121.92)
 		)
 		(stroke
@@ -3880,16 +3821,6 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 139.7) (xy 21.59 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18004cbb-48d7-4b92-af69-9c8908f536cb")
-	)
-	(wire
-		(pts
 			(xy 204.47 63.5) (xy 204.47 64.77)
 		)
 		(stroke
@@ -3910,7 +3841,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 135.89) (xy 40.64 135.89)
+			(xy 34.29 135.89) (xy 40.64 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4020,16 +3951,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 135.89) (xy 40.64 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "330c755c-7528-46a8-9b67-9bf2e31be316")
-	)
-	(wire
-		(pts
 			(xy 130.81 64.77) (xy 130.81 63.5)
 		)
 		(stroke
@@ -4090,7 +4011,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 143.51) (xy 40.64 143.51)
+			(xy 34.29 143.51) (xy 40.64 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4247,6 +4168,16 @@
 			(type default)
 		)
 		(uuid "648077cb-46db-4bba-a5c3-c2902d4c7a12")
+	)
+	(wire
+		(pts
+			(xy 40.64 137.16) (xy 40.64 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68523399-0eac-40ed-825a-25dbc2c549ee")
 	)
 	(wire
 		(pts
@@ -4630,16 +4561,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 143.51) (xy 40.64 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb00cc47-22bc-4bc1-bbf1-a09af589a3d6")
-	)
-	(wire
-		(pts
 			(xy 231.14 146.05) (xy 231.14 137.16)
 		)
 		(stroke
@@ -4680,6 +4601,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 143.51) (xy 54.61 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c31f5204-ea06-4e77-a5d2-528e0bd55fbd")
+	)
+	(wire
+		(pts
 			(xy 54.61 138.43) (xy 54.61 135.89)
 		)
 		(stroke
@@ -4710,7 +4641,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 139.7) (xy 21.59 143.51)
+			(xy 21.59 135.89) (xy 21.59 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4820,16 +4751,6 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 139.7) (xy 35.56 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e03c227e-96a7-41ee-bb7c-dd982b534d2c")
-	)
-	(wire
-		(pts
 			(xy 93.98 153.67) (xy 104.14 153.67)
 		)
 		(stroke
@@ -4917,6 +4838,16 @@
 			(type default)
 		)
 		(uuid "f0fe0cd3-901b-4d63-bbed-3c3d70c22a72")
+	)
+	(wire
+		(pts
+			(xy 40.64 142.24) (xy 40.64 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26bfd7e-ef44-4ddb-827c-3fa3e32372ce")
 	)
 	(wire
 		(pts
@@ -7161,90 +7092,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Crystal_GND3")
-		(at 40.64 139.7 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4bdb8c4f-d1f8-485b-9389-7135045a2380")
-		(property "Reference" "Y2"
-			(at 44.45 138.4299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "25MHz"
-			(at 40.386 145.796 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm"
-			(at 40.64 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Three pin crystal, GND on pin 3"
-			(at 40.64 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69c2d389-7716-4aba-8703-59a9c52160b1")
-		)
-		(pin "2"
-			(uuid "361d447f-d6c5-4b7e-aec8-5b468060cd8a")
-		)
-		(pin "3"
-			(uuid "3ae8aa38-5190-4dd3-bc15-694a3d2fb5c5")
-		)
-		(instances
-			(project "TEST"
-				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "Y2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 40.64 76.2 90)
 		(unit 1)
@@ -7396,6 +7243,88 @@
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
 					(reference "#PWR0208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Crystal_Small")
+		(at 40.64 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c95babe-3cda-46d5-87c4-d4fe451d8434")
+		(property "Reference" "Y2"
+			(at 43.18 138.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "25MHz"
+			(at 43.18 140.9699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Two pin crystal, small symbol"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04dad9e2-000f-4363-9e60-e980878f685f")
+		)
+		(pin "2"
+			(uuid "5f0f6478-78c7-4456-9958-a09b2263412d")
+		)
+		(instances
+			(project "TEST"
+				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
+					(reference "Y2")
 					(unit 1)
 				)
 			)
@@ -8384,7 +8313,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 107.95 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8452,14 +8381,15 @@
 				)
 			)
 		)
-		(property "Value" "DVDDE"
-			(at 213.36 45.72 0)
+		(property "Value" "AVDDE"
+			(at 215.9 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9963,7 +9893,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 107.95 146.05 0)
 			(hide yes)
 			(show_name no)
