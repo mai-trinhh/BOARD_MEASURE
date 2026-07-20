@@ -4979,6 +4979,16 @@
 		)
 		(uuid "1862c87f-239f-4c83-830a-8232df7a15c2")
 	)
+	(label "ETH_RX1_N"
+		(at 118.11 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bebc118-4b7d-45ce-82eb-94f654bee5af")
+	)
 	(label "ETH_TX_P"
 		(at 187.96 119.38 0)
 		(effects
@@ -5038,6 +5048,16 @@
 			(justify left bottom)
 		)
 		(uuid "58cacb9a-cbe1-4013-9fb0-3a7fca65bfcb")
+	)
+	(label "ETH_RX1_P"
+		(at 118.11 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6085d6eb-b1ae-4bfe-a9ec-9394e3af581e")
 	)
 	(label "ETH_TCT"
 		(at 187.96 121.92 0)
@@ -5217,7 +5237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04656b51-f00f-43d9-9b22-be5fb7ba3ad9")
-		(property "Reference" "#PWR0189"
+		(property "Reference" "#PWR0202"
 			(at 73.66 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5277,7 +5297,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0189")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -5295,7 +5315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08778842-1954-4b21-b04d-21b946dedb1b")
-		(property "Reference" "#PWR0183"
+		(property "Reference" "#PWR0196"
 			(at 27.94 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5355,7 +5375,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0183")
+					(reference "#PWR0196")
 					(unit 1)
 				)
 			)
@@ -5373,7 +5393,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "152bb731-3103-4d3e-bf2f-6e41cab35001")
-		(property "Reference" "R122"
+		(property "Reference" "R121"
 			(at 115.57 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5428,6 +5448,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 113.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 113.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 113.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 113.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 113.03 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f6f1b0b-bced-49fe-84b4-88a8475959a2")
 		)
@@ -5437,7 +5512,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R122")
+					(reference "R121")
 					(unit 1)
 				)
 			)
@@ -5454,7 +5529,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15970b06-03e9-4ba9-b688-198336bdcc53")
-		(property "Reference" "C75"
+		(property "Reference" "C78"
 			(at 103.886 156.972 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5507,6 +5582,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 107.95 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 107.95 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 107.95 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 107.95 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 107.95 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7fe238c5-8934-4f76-b6a5-863343267017")
 		)
@@ -5516,7 +5646,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C75")
+					(reference "C78")
 					(unit 1)
 				)
 			)
@@ -5533,7 +5663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "228966e1-8662-4382-9455-0a7e967b7090")
-		(property "Reference" "C87"
+		(property "Reference" "C90"
 			(at 246.634 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5586,6 +5716,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 251.46 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 251.46 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 251.46 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 251.46 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 251.46 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d2c61b58-4838-4dc0-960d-dbdcdea037e1")
 		)
@@ -5595,7 +5780,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C87")
+					(reference "C90")
 					(unit 1)
 				)
 			)
@@ -5613,7 +5798,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25321565-921c-4e53-a25e-628c5d7a4492")
-		(property "Reference" "C85"
+		(property "Reference" "C88"
 			(at 240.03 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5635,7 +5820,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 237.1852 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5668,6 +5853,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 236.22 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 236.22 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 236.22 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 236.22 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 236.22 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5afa02f8-8789-43f6-99d6-1c6273bd02c3")
 		)
@@ -5677,7 +5917,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C85")
+					(reference "C88")
 					(unit 1)
 				)
 			)
@@ -5695,7 +5935,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27bbf5b7-eed7-461d-883f-507209c30d2c")
-		(property "Reference" "#PWR0184"
+		(property "Reference" "#PWR0197"
 			(at 40.64 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5755,7 +5995,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0184")
+					(reference "#PWR0197")
 					(unit 1)
 				)
 			)
@@ -5772,7 +6012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d967dd0-fb2a-4d5b-8e24-38df1567d852")
-		(property "Reference" "#PWR0190"
+		(property "Reference" "#PWR0203"
 			(at 74.93 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -5832,7 +6072,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0190")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -5849,7 +6089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2df67a18-c129-4cb8-aa3a-5f4a7bba037c")
-		(property "Reference" "C78"
+		(property "Reference" "C81"
 			(at 132.334 117.094 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5902,6 +6142,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 137.16 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 137.16 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 137.16 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 137.16 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 137.16 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "abfc8447-2fbc-49ec-b4c0-f167de479422")
 		)
@@ -5911,7 +6206,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C78")
+					(reference "C81")
 					(unit 1)
 				)
 			)
@@ -5929,7 +6224,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3231695d-08cb-4e22-8206-1a84866f09ae")
-		(property "Reference" "C88"
+		(property "Reference" "C91"
 			(at 264.16 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5984,6 +6279,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 260.35 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 260.35 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 260.35 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 260.35 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 260.35 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c82924ec-1a98-434e-bc61-04b5b64681ea")
 		)
@@ -5993,7 +6343,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C88")
+					(reference "C91")
 					(unit 1)
 				)
 			)
@@ -6011,7 +6361,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34ba5d5f-3ba0-4a94-bc4f-8203101b1454")
-		(property "Reference" "C86"
+		(property "Reference" "C89"
 			(at 245.11 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6066,6 +6416,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "60b80d14-4a23-4abe-bc31-e22680314e0e")
 		)
@@ -6075,7 +6480,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C86")
+					(reference "C89")
 					(unit 1)
 				)
 			)
@@ -6093,7 +6498,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35a8be7a-9345-4ea2-9ede-534a78fb6300")
-		(property "Reference" "#PWR0188"
+		(property "Reference" "#PWR0201"
 			(at 68.58 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6153,7 +6558,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0188")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -6170,7 +6575,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3860bf6c-18f8-4504-99d6-47b081b09834")
-		(property "Reference" "#PWR0199"
+		(property "Reference" "#PWR0212"
 			(at 127 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6230,7 +6635,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0199")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -6248,7 +6653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ccfb12c-9396-490f-97bf-7277aae15fb1")
-		(property "Reference" "R123"
+		(property "Reference" "R122"
 			(at 130.81 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6303,6 +6708,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 128.27 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 128.27 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 128.27 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 128.27 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 128.27 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2f32ff43-7e4f-4a10-a7e7-b5f9a29fcfe4")
 		)
@@ -6312,7 +6772,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R123")
+					(reference "R122")
 					(unit 1)
 				)
 			)
@@ -6329,7 +6789,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d1585e3-8cc3-4b3d-9ebb-26978cb617cb")
-		(property "Reference" "C68"
+		(property "Reference" "C71"
 			(at 26.67 132.588 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6382,6 +6842,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 30.48 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 30.48 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 30.48 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 30.48 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 30.48 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15d5afaf-a709-4973-8e84-b0632140147b")
 		)
@@ -6391,7 +6906,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C68")
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -6409,7 +6924,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e08ea7d-596e-41f6-9598-9f9f8d7f4b46")
-		(property "Reference" "#PWR0195"
+		(property "Reference" "#PWR0208"
 			(at 83.82 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6469,7 +6984,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0195")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -6486,7 +7001,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "413371b6-74b0-40db-bbf5-5dfe7e34fda0")
-		(property "Reference" "R119"
+		(property "Reference" "R118"
 			(at 55.88 29.464 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6539,6 +7054,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 60.96 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 60.96 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 60.96 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 60.96 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 60.96 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2459fc7f-d894-4c31-84b8-ad37fa38a446")
 		)
@@ -6548,7 +7118,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R119")
+					(reference "R118")
 					(unit 1)
 				)
 			)
@@ -6566,7 +7136,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42056db9-7f8d-4ac7-b564-a1ede01c51b5")
-		(property "Reference" "C71"
+		(property "Reference" "C74"
 			(at 72.39 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6588,7 +7158,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 69.5452 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6621,6 +7191,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "36cbd721-0f81-48b3-963e-906b5798919b")
 		)
@@ -6630,7 +7255,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C71")
+					(reference "C74")
 					(unit 1)
 				)
 			)
@@ -6647,7 +7272,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4484b4b2-3df9-468e-91a7-61761b97033a")
-		(property "Reference" "C69"
+		(property "Reference" "C72"
 			(at 26.67 141.986 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6700,6 +7325,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 30.48 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 30.48 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 30.48 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 30.48 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 30.48 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "073584a7-386e-4e87-a950-0cb043f74e06")
 		)
@@ -6709,7 +7389,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C69")
+					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -6760,7 +7440,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://wizwiki.net/wiki/lib/exe/fetch.php/products:w5500:w5500_ds_v109e.pdf"
+		(property "Datasheet" ""
 			(at 78.74 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6772,6 +7452,61 @@
 			)
 		)
 		(property "Description" "10/100Mb SPI Ethernet controller with TCP/IP stack, LQFP-48"
+			(at 78.74 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 78.74 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 78.74 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 78.74 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 78.74 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 78.74 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6947,7 +7682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "493093f4-de60-4b53-b2e1-cfe40224da41")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR0214"
 			(at 128.27 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7007,7 +7742,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0201")
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -7025,7 +7760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a4e46a1-4827-425a-ae0b-e0ab11f1d048")
-		(property "Reference" "#PWR0187"
+		(property "Reference" "#PWR0200"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -7085,7 +7820,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0187")
+					(reference "#PWR0200")
 					(unit 1)
 				)
 			)
@@ -7102,7 +7837,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5243d0c6-bcc3-4743-9e9d-774eba1d2e55")
-		(property "Reference" "R118"
+		(property "Reference" "R117"
 			(at 35.56 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7155,6 +7890,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 40.64 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 40.64 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 40.64 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 40.64 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 40.64 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8b1bce51-ced4-4716-901b-ec12a949595a")
 		)
@@ -7164,7 +7954,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R118")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -7182,7 +7972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52a769d4-6651-4cc7-bc7a-b8b96850e55e")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR0221"
 			(at 231.14 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7242,7 +8032,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0208")
+					(reference "#PWR0221")
 					(unit 1)
 				)
 			)
@@ -7315,6 +8105,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 40.64 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 40.64 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 40.64 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 40.64 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 40.64 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "04dad9e2-000f-4363-9e60-e980878f685f")
 		)
@@ -7341,7 +8186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e94228d-2526-4d89-bcb0-6a83162bd798")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR0204"
 			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7401,7 +8246,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0191")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -7419,7 +8264,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fb4f0da-203c-4937-bf03-5f709f0afa4d")
-		(property "Reference" "#PWR0197"
+		(property "Reference" "#PWR0210"
 			(at 92.71 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7479,7 +8324,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0197")
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)
@@ -7497,7 +8342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fc32428-c645-4948-9188-dc37664e0708")
-		(property "Reference" "C73"
+		(property "Reference" "C76"
 			(at 87.63 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7519,7 +8364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 84.7852 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7552,6 +8397,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 83.82 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 83.82 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 83.82 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 83.82 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 83.82 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "01af686c-b76a-4db7-a530-7be2be4b64f0")
 		)
@@ -7561,7 +8461,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C73")
+					(reference "C76")
 					(unit 1)
 				)
 			)
@@ -7579,7 +8479,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "608269c2-f751-4644-9245-c45f81e4f33d")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0218"
 			(at 212.09 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7639,7 +8539,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0205")
+					(reference "#PWR0218")
 					(unit 1)
 				)
 			)
@@ -7657,7 +8557,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "649bf682-7b8f-42f7-8d84-55bfe6fb1aa1")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0215"
 			(at 139.7 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7717,7 +8617,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0202")
+					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
@@ -7735,7 +8635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "678b786b-aaff-4469-b7cd-1aa12403bcac")
-		(property "Reference" "#PWR0196"
+		(property "Reference" "#PWR0209"
 			(at 88.9 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7795,7 +8695,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0196")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -7812,7 +8712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67f50251-4121-4cac-bd0f-fe6087ba856a")
-		(property "Reference" "C72"
+		(property "Reference" "C75"
 			(at 71.12 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7865,6 +8765,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 74.93 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 74.93 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 74.93 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 74.93 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 74.93 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "164a3dfc-b7c9-4e5a-96f3-a4115eaa78ed")
 		)
@@ -7874,7 +8829,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C72")
+					(reference "C75")
 					(unit 1)
 				)
 			)
@@ -7892,7 +8847,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a079535-eae5-46ea-94e2-31f45f5905d2")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0216"
 			(at 139.7 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7952,7 +8907,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0203")
+					(reference "#PWR0216")
 					(unit 1)
 				)
 			)
@@ -7970,7 +8925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7cbd9bb5-674e-4ba7-ad07-a90a81cac8f9")
-		(property "Reference" "C80"
+		(property "Reference" "C83"
 			(at 151.13 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,6 +8980,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 147.32 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 147.32 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 147.32 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 147.32 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 147.32 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bc1e97fe-af79-4811-a2f7-fd4e8ee756b9")
 		)
@@ -8034,7 +9044,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C80")
+					(reference "C83")
 					(unit 1)
 				)
 			)
@@ -8052,7 +9062,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7fcb0ea2-d3ea-462a-96cf-b7f47ae74f42")
-		(property "Reference" "#PWR0194"
+		(property "Reference" "#PWR0207"
 			(at 81.28 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -8112,7 +9122,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0194")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -8129,7 +9139,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88fc2e37-7efc-4831-b1cf-9427c36ae772")
-		(property "Reference" "R127"
+		(property "Reference" "R126"
 			(at 249.682 131.064 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8182,6 +9192,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 255.27 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 255.27 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 255.27 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 255.27 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 255.27 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "93d4862f-6fe6-450f-86ff-592f76c437a5")
 		)
@@ -8191,7 +9256,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R127")
+					(reference "R126")
 					(unit 1)
 				)
 			)
@@ -8209,7 +9274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a6a6886-aca3-4d3a-97d7-91e42bb17cdf")
-		(property "Reference" "R120"
+		(property "Reference" "R119"
 			(at 100.33 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8264,6 +9329,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 97.79 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 97.79 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 97.79 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 97.79 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 97.79 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0378d51e-8ae8-4b59-a925-1178bce14cd5")
 		)
@@ -8273,7 +9393,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R120")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -8313,7 +9433,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
 			(at 107.95 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8337,6 +9457,61 @@
 		)
 		(property "Description" "test point"
 			(at 107.95 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 107.95 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 107.95 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 107.95 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 107.95 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 107.95 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8370,7 +9545,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96e670fc-2bb0-43a3-ad2b-80099841072e")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0219"
 			(at 213.36 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8431,7 +9606,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0206")
+					(reference "#PWR0219")
 					(unit 1)
 				)
 			)
@@ -8449,7 +9624,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a186d37a-fc7a-40a1-b2d8-c7a5601bad85")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR0223"
 			(at 265.43 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8509,7 +9684,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0210")
+					(reference "#PWR0223")
 					(unit 1)
 				)
 			)
@@ -8526,7 +9701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2fdc295-5636-43ee-be87-1e7038926e4b")
-		(property "Reference" "#PWR0198"
+		(property "Reference" "#PWR0211"
 			(at 127 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8586,7 +9761,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0198")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)
@@ -8603,7 +9778,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3e2888f-16d5-458b-b246-b60ba21a250f")
-		(property "Reference" "C74"
+		(property "Reference" "C77"
 			(at 78.74 92.964 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8656,6 +9831,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 83.82 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 83.82 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 83.82 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 83.82 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 83.82 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82a19d8b-19ef-4d9d-bbe9-120561e8dae3")
 		)
@@ -8665,7 +9895,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C74")
+					(reference "C77")
 					(unit 1)
 				)
 			)
@@ -8683,7 +9913,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a84a604d-6fd0-4844-a75a-c21c57db0c06")
-		(property "Reference" "C77"
+		(property "Reference" "C80"
 			(at 134.62 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,6 +9968,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 130.81 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 130.81 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 130.81 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 130.81 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 130.81 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ae3c79e5-278c-4956-8311-7989d628b30c")
 		)
@@ -8747,7 +10032,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C77")
+					(reference "C80")
 					(unit 1)
 				)
 			)
@@ -8764,7 +10049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad32bc27-1b56-49ce-a124-2d606a1c1e39")
-		(property "Reference" "#PWR0193"
+		(property "Reference" "#PWR0206"
 			(at 81.28 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8824,7 +10109,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0193")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -8842,7 +10127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af271c17-c34a-41e3-8642-95f504771e81")
-		(property "Reference" "#PWR0185"
+		(property "Reference" "#PWR0198"
 			(at 40.64 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8902,7 +10187,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0185")
+					(reference "#PWR0198")
 					(unit 1)
 				)
 			)
@@ -8919,7 +10204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b50f59af-1475-4310-a86f-4aff3442ca5f")
-		(property "Reference" "#PWR0200"
+		(property "Reference" "#PWR0213"
 			(at 127 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8979,7 +10264,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0200")
+					(reference "#PWR0213")
 					(unit 1)
 				)
 			)
@@ -9049,6 +10334,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 60.96 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 60.96 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 60.96 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 60.96 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 60.96 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac4bbdb1-981b-476d-b8a6-274bf3f9e814")
 		)
@@ -9075,7 +10415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b56792f9-9dce-4e9b-b133-3d89772c5855")
-		(property "Reference" "R126"
+		(property "Reference" "R125"
 			(at 249.682 120.904 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9128,6 +10468,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 255.27 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 255.27 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 255.27 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 255.27 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 255.27 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c4c88475-e052-4c2c-a6cb-ed49c122f310")
 		)
@@ -9137,7 +10532,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R126")
+					(reference "R125")
 					(unit 1)
 				)
 			)
@@ -9154,7 +10549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5788bfe-b96f-4aaa-ad09-95281e13b6dd")
-		(property "Reference" "C79"
+		(property "Reference" "C82"
 			(at 132.334 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9207,6 +10602,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 137.16 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 137.16 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 137.16 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 137.16 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 137.16 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c4ca5561-c41d-485b-89a3-14f9206a139e")
 		)
@@ -9216,7 +10666,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C79")
+					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -9234,7 +10684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6be1a62-b5c2-4f9d-be58-1f2eb37ca11b")
-		(property "Reference" "C82"
+		(property "Reference" "C85"
 			(at 189.23 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9289,6 +10739,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 185.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 185.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 185.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 185.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 185.42 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a77420d7-4b4c-43a6-9721-1574b965a65b")
 		)
@@ -9298,7 +10803,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C82")
+					(reference "C85")
 					(unit 1)
 				)
 			)
@@ -9316,7 +10821,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b940c9f4-595e-4ea2-8d33-ca4cc25f8c32")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR0220"
 			(at 213.36 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -9376,7 +10881,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0207")
+					(reference "#PWR0220")
 					(unit 1)
 				)
 			)
@@ -9394,7 +10899,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b99ae172-0e0e-4b4d-b433-06922eddc398")
-		(property "Reference" "#PWR0192"
+		(property "Reference" "#PWR0205"
 			(at 76.2 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -9454,7 +10959,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0192")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -9472,7 +10977,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcc58093-a622-4ec8-bea4-3ff9c8893bf8")
-		(property "Reference" "C84"
+		(property "Reference" "C87"
 			(at 227.33 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9527,6 +11032,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 223.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 223.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 223.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 223.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 223.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d2428af7-04ac-4528-ac7b-fcd882a7349b")
 		)
@@ -9536,7 +11096,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C84")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -9554,7 +11114,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd72b3eb-b859-402b-b68d-7ff5b014782d")
-		(property "Reference" "R124"
+		(property "Reference" "R123"
 			(at 146.05 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,6 +11169,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 143.51 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 143.51 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 143.51 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 143.51 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 143.51 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d0cc3082-97a2-4c0a-b198-6d0b92cf2398")
 		)
@@ -9618,7 +11233,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R124")
+					(reference "R123")
 					(unit 1)
 				)
 			)
@@ -9636,7 +11251,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c76df0b9-af7f-4b3d-a055-02973b391acb")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR0195"
 			(at 21.59 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9696,7 +11311,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0182")
+					(reference "#PWR0195")
 					(unit 1)
 				)
 			)
@@ -9713,7 +11328,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca1d0b47-0ee6-41cf-9e92-1de26710f352")
-		(property "Reference" "C76"
+		(property "Reference" "C79"
 			(at 103.886 164.592 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9766,6 +11381,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 107.95 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 107.95 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 107.95 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 107.95 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 107.95 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bad9082d-35ad-42b7-a487-5ec23cab55a1")
 		)
@@ -9775,7 +11445,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C76")
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -9793,7 +11463,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3b72539-5487-47be-9c3c-e9b133a988de")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0217"
 			(at 143.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9853,7 +11523,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0204")
+					(reference "#PWR0217")
 					(unit 1)
 				)
 			)
@@ -9893,7 +11563,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
 			(at 107.95 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -9917,6 +11587,61 @@
 		)
 		(property "Description" "test point"
 			(at 107.95 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 107.95 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 107.95 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 107.95 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 107.95 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 107.95 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9950,7 +11675,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8d687a4-caf1-489f-bef5-27a365d20686")
-		(property "Reference" "J15"
+		(property "Reference" "J14"
 			(at 222.25 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9981,7 +11706,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1811141815_HANRUN-Zhongshan-HanRun-Elec-HR911105A_C12074.pdf"
+		(property "Datasheet" ""
 			(at 220.98 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9993,6 +11718,61 @@
 			)
 		)
 		(property "Description" "1 Port RJ45 Magjack Connector Through Hole 10/100 Base-T, AutoMDIX"
+			(at 220.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 220.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 220.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 220.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 220.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -10045,7 +11825,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "J15")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -10063,7 +11843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db731737-cc00-4f3f-8fee-148ee7e75d88")
-		(property "Reference" "C83"
+		(property "Reference" "C86"
 			(at 208.28 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10118,6 +11898,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 204.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 204.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 204.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 204.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 204.47 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9f432fac-6abc-4948-89bc-5d2af688bbd3")
 		)
@@ -10127,7 +11962,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C83")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -10144,7 +11979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd3b2420-fd6e-4ecf-80ca-fd2c5dcae1f2")
-		(property "Reference" "R121"
+		(property "Reference" "R120"
 			(at 102.616 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10197,6 +12032,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 107.95 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 107.95 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 107.95 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 107.95 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 107.95 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9099e362-7e12-4267-abee-c41754f32e3f")
 		)
@@ -10206,7 +12096,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R121")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -10224,7 +12114,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfee76e4-0ff4-4906-bfc5-ea270c9478f4")
-		(property "Reference" "C81"
+		(property "Reference" "C84"
 			(at 170.18 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10279,6 +12169,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 166.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 166.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 166.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 166.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 166.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a59340bb-6f1f-4838-96c2-b6cee4b3ec3b")
 		)
@@ -10288,7 +12233,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C81")
+					(reference "C84")
 					(unit 1)
 				)
 			)
@@ -10305,7 +12250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f2a228c7-2b50-4243-ab81-ad804197d246")
-		(property "Reference" "R125"
+		(property "Reference" "R124"
 			(at 217.424 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10358,6 +12303,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 222.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 222.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 222.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 222.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 222.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4ce8e854-dcc9-491f-a378-14a448afb951")
 		)
@@ -10367,7 +12367,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "R125")
+					(reference "R124")
 					(unit 1)
 				)
 			)
@@ -10385,7 +12385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3175d2c-d0e4-41f9-9f21-692e462c1121")
-		(property "Reference" "C70"
+		(property "Reference" "C73"
 			(at 52.07 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10407,7 +12407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 49.2252 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10440,6 +12440,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 48.26 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "babe42d6-7727-4cf3-8b9d-14c95a948e35")
 		)
@@ -10449,7 +12504,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "C70")
+					(reference "C73")
 					(unit 1)
 				)
 			)
@@ -10467,7 +12522,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6395937-a804-44fd-9c64-155fdd19337f")
-		(property "Reference" "#PWR0209"
+		(property "Reference" "#PWR0222"
 			(at 236.22 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10527,7 +12582,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0209")
+					(reference "#PWR0222")
 					(unit 1)
 				)
 			)
@@ -10545,7 +12600,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f75c43b3-e78b-4f59-99bf-93dd358692e4")
-		(property "Reference" "#PWR0186"
+		(property "Reference" "#PWR0199"
 			(at 48.26 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -10605,7 +12660,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/ffab0258-4f3f-4f66-a55f-a7b057e77b43"
-					(reference "#PWR0186")
+					(reference "#PWR0199")
 					(unit 1)
 				)
 			)

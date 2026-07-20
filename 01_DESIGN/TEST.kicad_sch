@@ -302,7 +302,7 @@
 				(justify left)
 			)
 		)
-		(pin "RS485M_RXD" input
+		(pin "RS485M_RXD_ESP" input
 			(at 184.15 69.85 180)
 			(uuid "4ef12853-fad6-40e8-a12f-46fc794ad8b8")
 			(effects
@@ -312,7 +312,7 @@
 				(justify left)
 			)
 		)
-		(pin "RS485M_TXD" output
+		(pin "RS485M_TXD_ESP" output
 			(at 184.15 72.39 180)
 			(uuid "9a44c568-11e3-49cb-bd48-096e2cd792f5")
 			(effects
@@ -322,7 +322,7 @@
 				(justify left)
 			)
 		)
-		(pin "RS485S_RXD" input
+		(pin "RS485S_RXD_ESP" input
 			(at 184.15 62.23 180)
 			(uuid "d0cb2351-ad13-41f2-95dd-c66ae3725821")
 			(effects
@@ -332,7 +332,7 @@
 				(justify left)
 			)
 		)
-		(pin "RS485S_TXD" output
+		(pin "RS485S_TXD_ESP" output
 			(at 184.15 64.77 180)
 			(uuid "42d04064-ba65-45cf-9885-f8f5ada9fab5")
 			(effects
@@ -750,7 +750,7 @@
 				(justify right)
 			)
 		)
-		(pin "IRQ1" output
+		(pin "IRQ1_ESP" output
 			(at 116.84 73.66 0)
 			(uuid "fdd69cc7-e4c1-44e6-8c25-76eb986786b9")
 			(effects
@@ -760,7 +760,7 @@
 				(justify right)
 			)
 		)
-		(pin "IRQ2" output
+		(pin "IRQ2_ESP" output
 			(at 116.84 76.2 0)
 			(uuid "8e4035a1-47fb-45e3-a658-84a6c4be5dcf")
 			(effects
@@ -770,7 +770,7 @@
 				(justify right)
 			)
 		)
-		(pin "WARNOUT" output
+		(pin "WARNOUT_ESP" output
 			(at 116.84 78.74 0)
 			(uuid "8f9af155-8b9c-4c4e-9f35-74f5d413ee09")
 			(effects

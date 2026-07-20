@@ -3404,12 +3404,6 @@
 		(uuid "df8195fe-7bd3-4230-83af-14860d60433c")
 	)
 	(junction
-		(at 93.98 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5ef0b2d-e595-4320-9000-4236545a43a5")
-	)
-	(junction
 		(at 118.11 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3767,26 +3761,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 36.83) (xy 93.98 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "559df9a0-f61f-4a14-89bf-6b41ad5d50cb")
-	)
-	(wire
-		(pts
-			(xy 78.74 36.83) (xy 93.98 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55c4a4c3-6c4b-41ba-955a-5b189fcca50a")
-	)
-	(wire
-		(pts
 			(xy 152.4 55.88) (xy 152.4 52.07)
 		)
 		(stroke
@@ -4077,7 +4051,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 36.83) (xy 109.22 36.83)
+			(xy 78.74 36.83) (xy 109.22 36.83)
 		)
 		(stroke
 			(width 0)
@@ -4497,16 +4471,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 58.42) (xy 93.98 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfbca1ca-0d76-44d9-b61c-9d26c796df8e")
-	)
-	(wire
-		(pts
 			(xy 232.41 62.23) (xy 232.41 45.72)
 		)
 		(stroke
@@ -4697,7 +4661,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "067e8957-8bb7-4906-8a68-811af8f8c0bc")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 262.89 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4757,88 +4721,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 93.98 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "06952b35-fe1a-44b1-bd24-311d9b5d20d0")
-		(property "Reference" "C8"
-			(at 95.504 51.816 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220uF, 35V"
-			(at 95.504 54.356 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10.5"
-			(at 94.9452 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 93.98 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04ace2c7-3e07-4735-8be8-f2c80c0e48b8")
-		)
-		(pin "2"
-			(uuid "811121a3-adfa-41d4-ab50-97091aae1f0b")
-		)
-		(instances
-			(project "TEST"
-				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C8")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -4855,7 +4738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d854d71-26e0-40be-b28a-270cc0b9701b")
-		(property "Reference" "C16"
+		(property "Reference" "C15"
 			(at 141.986 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4910,6 +4793,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 138.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 138.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 138.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 138.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 138.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a770af7f-899f-4f68-878c-4c54b10ccd53")
 		)
@@ -4919,7 +4857,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C16")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -4936,7 +4874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1150ed4f-1715-4cf7-801e-99871615057f")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR027"
 			(at 248.92 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4996,7 +4934,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR028")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -5013,7 +4951,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1477fac4-55c0-42f3-975c-3f20d0a4e650")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR026"
 			(at 232.41 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5073,7 +5011,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR027")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -5091,7 +5029,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "162fa044-1166-49c1-adce-0c312f81a1ee")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR020"
 			(at 170.18 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -5151,7 +5089,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR021")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -5169,7 +5107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1aaf74a9-beda-487a-a9c8-8d4cf38a0ce8")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR025"
 			(at 213.36 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5229,85 +5167,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 93.98 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1b7cd523-21a4-48e8-8c33-82cc0bffcd49")
-		(property "Reference" "#PWR011"
-			(at 93.98 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 93.98 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87c25fce-b5c0-4273-8947-2099e66b158d")
-		)
-		(instances
-			(project "TEST"
-				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR011")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -5325,7 +5185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c8ff48f-d273-4219-94ce-ef36cc6882d1")
-		(property "Reference" "C20"
+		(property "Reference" "C19"
 			(at 217.17 41.0209 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5347,7 +5207,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10.5"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-15_Kemet-U"
 			(at 214.3252 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5380,6 +5240,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 213.36 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 213.36 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 213.36 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 213.36 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 213.36 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8d83d746-09ff-40fe-821c-13ecdb882094")
 		)
@@ -5389,7 +5304,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C20")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -5429,7 +5344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
 			(at 55.88 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -5462,6 +5377,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 55.88 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 55.88 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 55.88 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 55.88 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 55.88 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
@@ -5482,7 +5452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "290be918-6c70-4f8e-85b7-34a5606fdba9")
-		(property "Reference" "C13"
+		(property "Reference" "C12"
 			(at 127.762 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5537,6 +5507,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 125.73 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 125.73 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 125.73 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 125.73 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 125.73 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45e76a57-55c2-459d-ab2d-5512156d6301")
 		)
@@ -5546,7 +5571,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C13")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -5564,7 +5589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29f1b2a8-2df4-43a5-8270-27cd943a3913")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR023"
 			(at 187.96 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5624,7 +5649,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR024")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -5742,7 +5767,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
 			(at 35.56 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -5775,6 +5800,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 35.56 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 35.56 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 35.56 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 35.56 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 35.56 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
@@ -5796,7 +5876,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "337c6f24-6263-4b6e-8900-03f9dc941efd")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR014"
 			(at 109.22 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5856,7 +5936,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR015")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5874,7 +5954,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "353f389f-7aa0-4185-805a-e13e07fcb7e8")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR024"
 			(at 200.66 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5934,7 +6014,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR025")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6006,6 +6086,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 50.8 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 50.8 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 50.8 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 50.8 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 50.8 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "639aea65-d58c-4381-82c6-83a5259d215d")
 		)
@@ -6033,7 +6168,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "397ab69b-54d4-419a-a687-ae855f750fb4")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR011"
 			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6093,7 +6228,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR012")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6110,7 +6245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e3fa4db-bdde-497e-9bbd-5fa640444e16")
-		(property "Reference" "C12"
+		(property "Reference" "C11"
 			(at 126.238 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6165,6 +6300,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "747a18c4-904d-420a-a61c-73012e5c744d")
 		)
@@ -6174,7 +6364,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C12")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -6225,7 +6415,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps5430.pdf"
+		(property "Datasheet" ""
 			(at 154.94 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6237,6 +6427,61 @@
 			)
 		)
 		(property "Description" "3A, Step Down Swift Converter, Adjustable Output Voltage, 5.5-36V Input Voltage, PowerSO-8"
+			(at 154.94 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 154.94 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 154.94 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 154.94 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 154.94 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 154.94 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6349,6 +6594,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 200.66 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 200.66 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 200.66 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 200.66 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 200.66 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77e92751-747c-4ba6-ab17-092977926c50")
 		)
@@ -6376,7 +6676,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "453b9a94-8e13-4b2a-98d3-184aee75056b")
-		(property "Reference" "C22"
+		(property "Reference" "C21"
 			(at 252.73 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6431,6 +6731,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 248.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 248.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 248.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 248.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 248.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "573c617a-10a4-41d6-b00a-1a09f0275daf")
 		)
@@ -6440,7 +6795,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C22")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -6536,7 +6891,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "535130e1-d17b-4be2-a55f-7483c81a5726")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR018"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6596,7 +6951,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR019")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6644,7 +6999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+		(property "Datasheet" ""
 			(at 73.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6699,6 +7054,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 60.96 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 60.96 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 60.96 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 60.96 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 60.96 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd73ebc3-cfd1-4786-9cae-2fb940b2eab9")
 		)
@@ -6728,7 +7138,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f410d8d-5260-4690-b71f-de864cd1cb1d")
-		(property "Reference" "C17"
+		(property "Reference" "C16"
 			(at 153.416 188.214 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6783,6 +7193,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 149.86 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 149.86 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 149.86 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 149.86 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 149.86 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c860f9ac-faf0-4775-9a79-eed09277dc94")
 		)
@@ -6792,7 +7257,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C17")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -6810,7 +7275,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6232d666-9ddb-4ab3-9d07-54246d3b6bc3")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR012"
 			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6870,7 +7335,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR013")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -6919,7 +7384,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+		(property "Datasheet" ""
 			(at 100.33 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6931,6 +7396,61 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(at 97.79 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 97.79 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 97.79 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 97.79 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 97.79 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 97.79 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -7015,6 +7535,61 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 59.69 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7130,7 +7705,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "709dcd59-a651-49c7-93a7-9b9591ba2edd")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR022"
 			(at 173.99 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -7190,7 +7765,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR023")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7207,7 +7782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "756ecb9b-fa8e-4887-87f4-7e7c1e7444ae")
-		(property "Reference" "C19"
+		(property "Reference" "C18"
 			(at 175.26 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7262,6 +7837,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 181.61 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 181.61 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 181.61 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 181.61 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 181.61 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "016b4a1b-8595-47be-9042-761529b01448")
 		)
@@ -7271,7 +7901,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C19")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -7367,7 +7997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cc3b1b6-1bcf-4c63-8633-b4631229e3ec")
-		(property "Reference" "C15"
+		(property "Reference" "C14"
 			(at 135.636 188.214 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7422,6 +8052,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 132.08 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 132.08 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 132.08 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 132.08 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 132.08 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "be13982e-2e0c-404b-bb35-05eaec25dcb4")
 		)
@@ -7431,7 +8116,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C15")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -7482,7 +8167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+		(property "Datasheet" ""
 			(at 187.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7495,6 +8180,61 @@
 		)
 		(property "Description" "40V 3A Schottky Diode, SMA"
 			(at 187.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 187.96 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 187.96 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 187.96 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 187.96 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 187.96 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +8348,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a3cd59d-f4d2-4a95-9b99-ba5256534a2f")
-		(property "Reference" "C18"
+		(property "Reference" "C17"
 			(at 159.766 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7663,6 +8403,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 156.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 156.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 156.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 156.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 156.21 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e05aec44-b035-47a0-9066-a4eb4f2e0f66")
 		)
@@ -7672,7 +8467,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C18")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -7710,7 +8505,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_12x12mm_H8mm"
+		(property "Footprint" "Inductor_SMD:L_Wuerth_HCM-7050"
 			(at 194.31 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7734,6 +8529,61 @@
 		)
 		(property "Description" "Inductor with iron core"
 			(at 194.31 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 194.31 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 194.31 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 194.31 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 194.31 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 194.31 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7791,7 +8641,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MiniMELF_Handsoldering"
+		(property "Footprint" "Diode_SMD:D_MiniMELF"
 			(at 74.295 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7802,7 +8652,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85153/bzd27series.pdf"
+		(property "Datasheet" ""
 			(at 78.74 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7815,6 +8665,61 @@
 		)
 		(property "Description" "800mW Zener Diode, 3.6-200V, SMF"
 			(at 78.74 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 78.74 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 78.74 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 78.74 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 78.74 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 78.74 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7873,7 +8778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
 			(at 77.47 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -7896,6 +8801,61 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 77.47 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 77.47 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 77.47 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 77.47 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 77.47 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 77.47 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -7971,6 +8931,61 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 67.31 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 67.31 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 67.31 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 67.31 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 67.31 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 67.31 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8062,6 +9077,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a276cab2-f27d-4ab5-a174-2749daa5b8a6")
 		)
@@ -8088,7 +9158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98075963-2277-4f33-a66c-491cb380c8e6")
-		(property "Reference" "C14"
+		(property "Reference" "C13"
 			(at 128.27 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8143,6 +9213,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 125.73 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 125.73 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 125.73 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 125.73 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 125.73 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "62e89377-5ddd-4173-abf9-0f9758ab0956")
 		)
@@ -8152,7 +9277,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C14")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -8170,7 +9295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9814ac8a-5c52-4a19-ad2a-d68d289abc6a")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR013"
 			(at 109.22 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8230,7 +9355,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR014")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -8270,7 +9395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MiniMELF_Handsoldering"
+		(property "Footprint" "Diode_SMD:D_MiniMELF"
 			(at 166.37 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8294,6 +9419,61 @@
 		)
 		(property "Description" "Zener diode"
 			(at 166.37 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 166.37 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 166.37 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 166.37 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 166.37 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 166.37 190.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8384,6 +9564,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 60.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 60.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 60.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 60.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 60.96 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "df126067-326d-40b2-a4bb-35844a89b128")
 		)
@@ -8411,7 +9646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a62580e3-b968-4bcf-b00f-f5e7b382ae6d")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR019"
 			(at 170.18 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -8471,7 +9706,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR020")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -8622,6 +9857,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 200.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 200.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 200.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 200.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 200.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e8e1c057-b977-44e4-a865-0d66826e92db")
 		)
@@ -8648,7 +9938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af14a82e-4a1b-4474-aaa9-6304dd7dbc1f")
-		(property "Reference" "C10"
+		(property "Reference" "C9"
 			(at 110.998 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8703,6 +9993,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4c40cc21-b870-4ce6-b0de-83a7e36454d2")
 		)
@@ -8712,7 +10057,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C10")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -8730,7 +10075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b19ef4f6-79f3-4d97-854f-440ec8f646b4")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 172.72 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8790,7 +10135,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -8808,7 +10153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2c541ce-91a8-4e07-9054-999e65f07f88")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR015"
 			(at 125.73 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8868,7 +10213,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR016")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -8885,7 +10230,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b839a1d5-ac97-49b4-9c2d-26af93570c1a")
-		(property "Reference" "C9"
+		(property "Reference" "C8"
 			(at 110.744 51.054 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8896,7 +10241,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF, 35V"
+		(property "Value" "470uF, 35V"
 			(at 110.744 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8940,6 +10285,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f216b643-995a-4bce-8861-597156a12182")
 		)
@@ -8949,7 +10349,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C9")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -8989,7 +10389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad"
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad"
 			(at 97.79 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -9012,6 +10412,61 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 97.79 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 97.79 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 97.79 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 97.79 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 97.79 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 97.79 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -9097,6 +10552,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "08d362af-afdb-4554-ba4a-5e348530e357")
 		)
@@ -9124,7 +10634,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2e824de-b3a3-4dc6-a8fa-3b899aece7ad")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 139.7 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9184,7 +10694,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9357,7 +10867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9eccdad-2125-4a30-9a80-8fc0f738dca4")
-		(property "Reference" "C11"
+		(property "Reference" "C10"
 			(at 119.888 188.468 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9412,6 +10922,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 115.57 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 115.57 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 115.57 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 115.57 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 115.57 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "eb372062-c054-4a47-b3dd-bd9cf3bd8514")
 		)
@@ -9421,7 +10986,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C11")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -9439,7 +11004,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de408b30-e053-4dbe-8921-5e09e78fd9b9")
-		(property "Reference" "C21"
+		(property "Reference" "C20"
 			(at 236.22 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9494,6 +11059,61 @@
 				)
 			)
 		)
+		(property "Copyright" ""
+			(at 232.41 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 232.41 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 232.41 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 232.41 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 232.41 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4667f203-4fe7-4fb6-9db8-ab26cba6d303")
 		)
@@ -9503,7 +11123,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "C21")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -9541,7 +11161,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT"
+		(property "Footprint" "CONVERTER:Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT_3D"
 			(at 95.25 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -9552,7 +11172,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tracopower.com/sites/default/files/products/datasheets/tmr1_datasheet.pdf"
+		(property "Datasheet" ""
 			(at 95.25 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -9564,6 +11184,61 @@
 			)
 		)
 		(property "Description" "42mA Regulated 1W DC/DC converter with 1.5kV isolation, 36V-75V input, 24V fixed Output Voltage, SIP-6"
+			(at 95.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 95.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 95.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 95.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 95.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 95.25 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9861,7 +11536,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT"
+		(property "Footprint" "CONVERTER:Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT_3D"
 			(at 95.25 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9872,7 +11547,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tracopower.com/sites/default/files/products/datasheets/tmr1_datasheet.pdf"
+		(property "Datasheet" ""
 			(at 95.25 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -9884,6 +11559,61 @@
 			)
 		)
 		(property "Description" "42mA Regulated 1W DC/DC converter with 1.5kV isolation, 36V-75V input, 24V fixed Output Voltage, SIP-6"
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 95.25 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9927,7 +11657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e515a767-8882-4bdc-9e65-d3c6ee65495e")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR016"
 			(at 125.73 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9987,7 +11717,7 @@
 		(instances
 			(project "TEST"
 				(path "/ad36ae71-529a-4657-927c-d9e9885ae867/aef5c9ae-1277-4d48-9b54-4fe6117e7bd8"
-					(reference "#PWR017")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -10049,6 +11779,61 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 50.8 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 50.8 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 50.8 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 50.8 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 50.8 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 50.8 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -10184,7 +11969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 35.56 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10207,6 +11992,61 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 35.56 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 35.56 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 35.56 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 35.56 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 35.56 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 35.56 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10288,6 +12128,61 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Copyright" ""
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RefDes" ""
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 67.31 144.78 0)
 			(hide yes)
 			(show_name no)

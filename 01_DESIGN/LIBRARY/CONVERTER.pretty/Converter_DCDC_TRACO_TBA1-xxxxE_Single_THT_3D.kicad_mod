@@ -1,0 +1,218 @@
+(footprint "Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT_3D"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DCDC-Converter, TRACO, TBA1-xxxxE, Single, 1W, Rev. October 31. 2023, https://www.tracopower.com/products/tba1e.pdf")
+	(tags "DCDC-Converter TRACO TBA1E THT SIP-7 1W")
+	(property "Reference" "REF**"
+		(at -1.65 -3.35 0)
+		(layer "F.SilkS")
+		(uuid "040b0df3-6e4d-47d6-82de-9baf28fef6df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT_3D"
+		(at -1.65 18.05 0)
+		(layer "F.Fab")
+		(uuid "75816e9b-500d-4b7e-a8ba-e1b7adf99e00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ebea46c4-d7c4-46b4-97c2-2790ba4bac7a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c69dd35a-e628-4125-9e65-97b2d65e679c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "converter_ACDC_DCDC"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ba9e7716-55bc-4969-a52a-784d36075e66")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.08 -2.51)
+		(end 1.46 -2.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0d92fdb-d273-4d7a-95a4-77f4df833920")
+	)
+	(fp_line
+		(start -5.08 -0.254)
+		(end -5.08 -2.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8aa5ac87-09d5-4178-810b-46de40e855e1")
+	)
+	(fp_line
+		(start -5.08 17.21)
+		(end -5.08 0.254)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c602bbf2-686d-4f48-a5a9-5841b1664d7e")
+	)
+	(fp_line
+		(start 1.46 -2.51)
+		(end 1.46 17.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aece59bc-0ccf-45c5-b206-0ceef675590b")
+	)
+	(fp_line
+		(start 1.46 17.21)
+		(end -5.08 17.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "457ec47b-dbf5-43ce-906a-788f3d826b7a")
+	)
+	(fp_poly
+		(pts
+			(xy -5.08 0) (xy -5.55 0.34) (xy -5.55 -0.34)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "9d123718-0a58-43e5-a46f-1652057cb3ee")
+	)
+	(fp_rect
+		(start -5.477446 -2.628173)
+		(end 1.6 17.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b0d51a4d-7200-4b40-b6aa-50fd92583255")
+	)
+	(fp_poly
+		(pts
+			(xy -3.65 -2.4) (xy 1.35 -2.4) (xy 1.35 17.1) (xy -4.904 17.139) (xy -4.904 -1.185)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f51f069e-fe3c-475a-b8f7-275e34dd1779")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.65 7.35 0)
+		(layer "F.Fab")
+		(uuid "4fe9af9b-d339-447c-a8cd-613e721d18e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.166667)
+		(uuid "013cee7d-46d5-4be8-9d32-25d15a10be29")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c0b6cf59-aebd-4efe-82a2-9e411d5f464b")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62 90)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b2bb74d4-81b4-4594-a6da-a3b9df37c6ad")
+	)
+	(pad "6" thru_hole circle
+		(at 0 12.7)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a17ae0c8-bd97-4f91-b17d-6c60f6918da9")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT.step"
+		(offset
+			(xyz 3.5 3.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "${KIPRJMOD}/MORNSUN_BxxxxS-2WR2.step"
+		(offset
+			(xyz -6 2 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)
